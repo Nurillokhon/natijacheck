@@ -1,0 +1,143 @@
+.registration-steps--creative .ant-steps {
+  background-color: #ffffff;
+}
+
+/* Tails va ikonlarni yashiramiz */
+.registration-steps--creative .ant-steps-item-tail,
+.registration-steps--creative .ant-steps-item-icon {
+  display: none;
+}
+
+/* Common */
+.registration-steps--creative .ant-steps-item {
+  position: relative;
+  min-width: 0;
+}
+
+/* Horizontal (desktop) arrow */
+.registration-steps--creative .ant-steps-horizontal .ant-steps-item {
+  flex: 1 1 0;
+}
+
+.registration-steps--creative
+  .ant-steps-horizontal
+  .ant-steps-item-container {
+  width: 100%;
+  padding: 16px 18px;
+  border-radius: 0;
+  background: #E1E1E1;
+  clip-path: polygon(
+    0% 0%,
+    calc(100% - 22px) 0%,
+    100% 50%,
+    calc(100% - 22px) 100%,
+    0% 100%
+  );
+}
+
+/* First & last rounding for horizontal */
+.registration-steps--creative
+  .ant-steps-horizontal
+  .ant-steps-item:first-child
+  .ant-steps-item-container {
+  border-top-left-radius: 6px;
+  border-bottom-left-radius: 6px;
+}
+
+.registration-steps--creative
+  .ant-steps-horizontal
+  .ant-steps-item:last-child
+  .ant-steps-item-container {
+  clip-path: inset(0 0 0 0);
+  border-top-right-radius: 6px;
+  border-bottom-right-radius: 6px;
+}
+
+/* Text */
+.registration-steps--creative .ant-steps-item-title {
+  font-weight: 700;
+  font-size: 14px;
+  color: rgba(0, 121, 106, 0.95);
+}
+
+.registration-steps--creative .ant-steps-item-description {
+  margin-top: 4px;
+  font-size: 12px;
+  color: rgba(0, 121, 106, 0.85);
+}
+
+/* Active / completed (green) */
+.registration-steps--creative
+  .ant-steps-item-process
+  .ant-steps-item-container,
+.registration-steps--creative
+  .ant-steps-item-finish
+  .ant-steps-item-container {
+  background: #00796A;
+}
+
+.registration-steps--creative
+  .ant-steps-item-process
+  .ant-steps-item-title,
+.registration-steps--creative
+  .ant-steps-item-process
+  .ant-steps-item-description,
+.registration-steps--creative
+  .ant-steps-item-finish
+  .ant-steps-item-title,
+.registration-steps--creative
+  .ant-steps-item-finish
+  .ant-steps-item-description {
+  color: #ffffff;
+}
+
+/* Narrower desktop */
+@media (max-width: 820px) {
+  .registration-steps--creative
+    .ant-steps-horizontal
+    .ant-steps-item-container {
+    padding: 14px 12px;
+  }
+  .registration-steps--creative .ant-steps-item-title {
+    font-size: 13px;
+  }
+  .registration-steps--creative .ant-steps-item-description {
+    font-size: 11px;
+  }
+}
+
+/* Mobile (vertical) pill style */
+.registration-steps--creative .ant-steps-vertical .ant-steps-item {
+  width: 100%;
+}
+
+.registration-steps--creative
+  .ant-steps-vertical
+  .ant-steps-item-container {
+  width: 100%;
+  clip-path: none !important;
+  border-radius: 12px !important;
+  margin-bottom: 12px;
+  padding: 12px 14px !important;
+  background: #E1E1E1 !important;
+}
+
+.registration-steps--creative
+  .ant-steps-vertical
+  .ant-steps-item-process
+  .ant-steps-item-container,
+.registration-steps--creative
+  .ant-steps-vertical
+  .ant-steps-item-finish
+  .ant-steps-item-container {
+  background: #00796A !important;
+}
+
+.registration-steps--creative
+  .ant-steps-vertical
+  .ant-steps-item-title,
+.registration-steps--creative
+  .ant-steps-vertical
+  .ant-steps-item-description {
+  color: inherit;
+}
